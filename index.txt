@@ -1,0 +1,74 @@
+1:"$Sreact.fragment"
+3:I[3719,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-517c23ff68f28ce4.js"],"ThemeProvider"]
+4:I[310,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-517c23ff68f28ce4.js"],"LocaleProvider"]
+5:I[4574,["461","static/chunks/461-a9a5d7b05a71d978.js","874","static/chunks/874-6cc630662f3664af.js","291","static/chunks/291-e39730cc9327e39b.js","177","static/chunks/app/layout-517c23ff68f28ce4.js"],"default"]
+6:I[7555,[],""]
+7:I[1295,[],""]
+8:I[6613,["461","static/chunks/461-a9a5d7b05a71d978.js","178","static/chunks/178-595a94b9af1e67b5.js","874","static/chunks/874-6cc630662f3664af.js","748","static/chunks/748-9dfaef93af12d415.js","974","static/chunks/app/page-a3fddc9f84634c5f.js"],"default"]
+9:I[9665,[],"MetadataBoundary"]
+b:I[9665,[],"OutletBoundary"]
+e:I[4911,[],"AsyncMetadataOutlet"]
+10:I[9665,[],"ViewportBoundary"]
+12:I[6614,[],""]
+:HL["/_next/static/css/1cd7e8d989a54362.css","style"]
+2:T6e5,
+    try {
+      const cfg = {"enabled":true,"locales":["zh","en"],"defaultLocale":"en","mode":"auto","fixedLocale":"en","persist":true,"switcher":true,"labels":{"zh":"中文","en":"English"}};
+      const storageKey = 'locale-storage';
+      const normalize = (value) => typeof value === 'string' ? value.trim().replace('_', '-').toLowerCase() : '';
+      const matchLocale = (candidate) => {
+        const normalized = normalize(candidate);
+        if (!normalized) return null;
+        if (cfg.locales.includes(normalized)) return normalized;
+        const language = normalized.split('-')[0];
+        if (cfg.locales.includes(language)) return language;
+        return null;
+      };
+
+      let resolved = null;
+
+      if (!cfg.enabled) {
+        resolved = cfg.defaultLocale;
+      } else if (cfg.persist) {
+        resolved = matchLocale(localStorage.getItem(storageKey));
+      }
+
+      if (!resolved) {
+        if (cfg.mode === 'fixed') {
+          resolved = cfg.fixedLocale;
+        } else {
+          resolved = matchLocale(navigator.language);
+        }
+      }
+
+      if (!resolved) {
+        resolved = cfg.defaultLocale;
+      }
+
+      const root = document.documentElement;
+      root.lang = resolved;
+      root.setAttribute('data-locale', resolved);
+
+      // The exported HTML is in the default locale. Hide it until LocaleProvider
+      // has switched languages, so visitors don't see a flash of the wrong one.
+      if (resolved !== cfg.defaultLocale) {
+        root.setAttribute('data-locale-pending', '');
+      }
+
+      if (cfg.persist) {
+        localStorage.setItem(storageKey, resolved);
+      }
+    } catch (e) {
+      const root = document.documentElement;
+      root.lang = 'en';
+      root.setAttribute('data-locale', 'en');
+    }
+  0:{"P":null,"b":"0EFaYlOUBZ0n8sivevo_l","p":"","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1cd7e8d989a54362.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"scroll-smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n              try {\n                const theme = localStorage.getItem('theme-storage');\n                const parsed = theme ? JSON.parse(theme) : null;\n                const setting = parsed?.state?.theme || 'system';\n                const prefersDark = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;\n                const effective = setting === 'dark' ? 'dark' : (setting === 'light' ? 'light' : (prefersDark ? 'dark' : 'light'));\n                var root = document.documentElement;\n                root.classList.add(effective);\n                root.setAttribute('data-theme', effective);\n              } catch (e) {\n                var root = document.documentElement;\n                root.classList.add('light');\n                root.setAttribute('data-theme', 'light');\n              }\n            "}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"font-sans antialiased","children":["$","$L3",null,{"children":["$","$L4",null,{"config":{"enabled":true,"locales":["zh","en"],"defaultLocale":"en","mode":"auto","fixedLocale":"en","persist":true,"switcher":true,"labels":{"zh":"中文","en":"English"}},"children":[["$","$L5",null,{"items":[{"title":"About","type":"page","target":"about","href":"/"},{"title":"Publications","type":"page","target":"publications","href":"/publications"},{"title":"Awards","type":"page","target":"awards","href":"/awards"},{"title":"CV","type":"page","target":"cv","href":"/cv"}],"siteTitle":"","enableOnePageMode":false,"i18n":"$0:f:0:1:1:props:children:1:props:children:1:props:children:props:children:props:config","itemsByLocale":{"zh":[{"title":"关于我","type":"page","target":"about","href":"/"},{"title":"论文","type":"page","target":"publications","href":"/publications"},{"title":"奖项","type":"page","target":"awards","href":"/awards"},{"title":"简历","type":"page","target":"cv","href":"/cv"}],"en":[{"title":"About","type":"page","target":"about","href":"/"},{"title":"Publications","type":"page","target":"publications","href":"/publications"},{"title":"Awards","type":"page","target":"awards","href":"/awards"},{"title":"CV","type":"page","target":"cv","href":"/cv"}]},"siteTitleByLocale":{"zh":"","en":""}}],["$","main",null,{"className":"min-h-screen pt-16 lg:pt-20","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],""]}]}]}]]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L8",null,{"dataByLocale":{"zh":{"author":{"name":"","publication_name":"Siqi Li","title":"","institution":"","avatar":"/portrait.jpg"},"social":{"email":"lisiqi_@mail.nwpu.edu.cn","github":"https://github.com/lisiqi-eng"},"features":{"enable_likes":false,"enable_one_page_mode":false},"enableOnePageMode":false,"researchInterests":[],"pagesToShow":[{"type":"about","id":"about","sections":[{"id":"about","type":"markdown","source":"bio.md","content":"我是西北工业大学航空工程专业的本科生。\n\n我的研究方向是三维视觉，主要关注三维重建与三维生成。\n"},{"id":"featured_publications","type":"publications","filter":"selected","limit":5,"publications":[{"id":"li2026lamp","title":"LaMP: Last-Meter Manifold Pose Estimation for Image-Goal Terminal UAV Navigation","titleNodes":[{"type":"text","text":"LaMP: Last-Meter Manifold Pose Estimation for Image-Goal Terminal "},{"type":"text","text":"UAV Navigation"}],"authors":[{"name":"Huafeng Li","isHighlighted":false,"isCorresponding":false,"isCoAuthor":false},{"name":"Siqi Li","isHighlighted":true,"isCorresponding":false,"isCoAuthor":false},{"name":"Xuanbin Wang","isHighlighted":false,"isCorresponding":false,"isCoAuthor":false},{"name":"Shangjie Xue","isHighlighted":false,"isCorresponding":false,"isCoAuthor":false},{"name":"Zhaoxiang Zhang","isHighlighted":false,"isCorresponding":false,"isCoAuthor":false},{"name":"Guiqing He","isHighlighted":false,"isCorresponding":false,"isCoAuthor":false},{"name":"Yuelei Xu","isHighlighted":false,"isCorresponding":false,"isCoAuthor":false}],"year":2026,"type":"conference","status":"published","tags":[],"keywords":"$0:f:0:1:2:children:1:props:children:0:props:dataByLocale:zh:pagesToShow:0:sections:1:publications:0:tags","researchArea":"machine-learning","journal":"","conference":"Proceedings of the 4th International Workshop on UAVs in Multimedia: Capturing the World from a New Perspective","pages":"35--39","doi":"10.1145/3841459.3841553","url":"https://doi.org/10.1145/3841459.3841553","venue":"UAVM","code":"https://github.com/Polaris-F/vggt-pairuav","abstract":"","description":"","selected":true,"bibtex":"@inproceedings{li2026lamp,\n  title = {{LaMP}: Last-Meter Manifold Pose Estimation for Image-Goal Terminal {UAV} Navigation},\n  author = {Li, Huafeng and Li, Siqi and Wang, Xuanbin and Xue, Shangjie and Zhang, Zhaoxiang and He, Guiqing and Xu, Yuelei},\n  booktitle = {Proceedings of the 4th International Workshop on UAVs in Multimedia: Capturing the World from a New Perspective},\n  year = {2026},\n  pages = {35--39},\n  doi = {10.1145/3841459.3841553},\n  url = {https://doi.org/10.1145/3841459.3841553}\n}"}]},{"id":"news","type":"list","source":"news.toml","items":[]}]}]},"en":{"author":{"name":"","publication_name":"Siqi Li","title":"","institution":"","avatar":"/portrait.jpg"},"social":{"email":"lisiqi_@mail.nwpu.edu.cn","github":"https://github.com/lisiqi-eng"},"features":{"enable_likes":false,"enable_one_page_mode":false},"enableOnePageMode":false,"researchInterests":[],"pagesToShow":[{"type":"about","id":"about","sections":[{"id":"about","type":"markdown","source":"bio.md","content":"I am an undergraduate student in Aeronautical Engineering at Northwestern Polytechnical University.\n\nMy research focuses on 3D vision, particularly 3D reconstruction and generation.\n"},{"id":"featured_publications","type":"publications","filter":"selected","limit":5,"publications":[{"id":"li2026lamp","title":"LaMP: Last-Meter Manifold Pose Estimation for Image-Goal Terminal UAV Navigation","titleNodes":[{"type":"text","text":"LaMP: Last-Meter Manifold Pose Estimation for Image-Goal Terminal "},{"type":"text","text":"UAV Navigation"}],"authors":[{"name":"Huafeng Li","isHighlighted":false,"isCorresponding":false,"isCoAuthor":false},{"name":"Siqi Li","isHighlighted":true,"isCorresponding":false,"isCoAuthor":false},{"name":"Xuanbin Wang","isHighlighted":false,"isCorresponding":false,"isCoAuthor":false},{"name":"Shangjie Xue","isHighlighted":false,"isCorresponding":false,"isCoAuthor":false},{"name":"Zhaoxiang Zhang","isHighlighted":false,"isCorresponding":false,"isCoAuthor":false},{"name":"Guiqing He","isHighlighted":false,"isCorresponding":false,"isCoAuthor":false},{"name":"Yuelei Xu","isHighlighted":false,"isCorresponding":false,"isCoAuthor":false}],"year":2026,"type":"conference","status":"published","tags":[],"keywords":"$0:f:0:1:2:children:1:props:children:0:props:dataByLocale:en:pagesToShow:0:sections:1:publications:0:tags","researchArea":"machine-learning","journal":"","conference":"Proceedings of the 4th International Workshop on UAVs in Multimedia: Capturing the World from a New Perspective","pages":"35--39","doi":"10.1145/3841459.3841553","url":"https://doi.org/10.1145/3841459.3841553","venue":"UAVM","code":"https://github.com/Polaris-F/vggt-pairuav","abstract":"","description":"","selected":true,"bibtex":"@inproceedings{li2026lamp,\n  title = {{LaMP}: Last-Meter Manifold Pose Estimation for Image-Goal Terminal {UAV} Navigation},\n  author = {Li, Huafeng and Li, Siqi and Wang, Xuanbin and Xue, Shangjie and Zhang, Zhaoxiang and He, Guiqing and Xu, Yuelei},\n  booktitle = {Proceedings of the 4th International Workshop on UAVs in Multimedia: Capturing the World from a New Perspective},\n  year = {2026},\n  pages = {35--39},\n  doi = {10.1145/3841459.3841553},\n  url = {https://doi.org/10.1145/3841459.3841553}\n}"}]},{"id":"news","type":"list","source":"news.toml","items":[]}]}]}},"defaultLocale":"en"}],["$","$L9",null,{"children":"$La"}],null,["$","$Lb",null,{"children":["$Lc","$Ld",["$","$Le",null,{"promise":"$@f"}]]}]]}],{},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","1hC7c3ZzHUrHT4t48AILT",{"children":[["$","$L10",null,{"children":"$L11"}],null]}],null]}],false]],"m":"$undefined","G":["$12","$undefined"],"s":false,"S":true}
+13:"$Sreact.suspense"
+14:I[4911,[],"AsyncMetadata"]
+a:["$","$13",null,{"fallback":null,"children":["$","$L14",null,{"promise":"$@15"}]}]
+d:null
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+c:null
+15:{"metadata":[["$","meta","0",{"name":"robots","content":"noindex, noarchive"}]],"error":null,"digest":"$undefined"}
+f:{"metadata":"$15:metadata","error":null,"digest":"$undefined"}

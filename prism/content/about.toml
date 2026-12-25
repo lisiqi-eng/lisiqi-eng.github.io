@@ -1,0 +1,20 @@
+type = "about"
+
+[profile]
+research_interests = []
+
+[[sections]]
+id = "about"
+type = "markdown"
+source = "bio.md"
+
+[[sections]]
+id = "featured_publications"
+type = "publications"
+filter = "selected"
+limit = 5
+
+[[sections]]
+id = "news"
+type = "list"
+source = "news.toml"

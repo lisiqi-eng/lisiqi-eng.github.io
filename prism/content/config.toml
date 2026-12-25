@@ -1,0 +1,56 @@
+[site]
+title = ""
+description = ""
+favicon = ""
+last_updated = ""
+
+[author]
+name = ""
+publication_name = "Siqi Li"
+title = ""
+institution = ""
+avatar = "/portrait.jpg"
+
+[social]
+email = "lisiqi_@mail.nwpu.edu.cn"
+github = "https://github.com/lisiqi-eng"
+
+[features]
+enable_likes = false
+enable_one_page_mode = false
+
+[i18n]
+enabled = true
+locales = ["zh", "en"]
+default_locale = "en"
+mode = "auto"
+persist = true
+switcher = true
+
+[i18n.labels]
+zh = "中文"
+en = "English"
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "Publications"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "Awards"
+type = "page"
+target = "awards"
+href = "/awards"
+
+[[navigation]]
+title = "CV"
+type = "page"
+target = "cv"
+href = "/cv"
