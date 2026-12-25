@@ -16,5 +16,6 @@ limit = 5
 
 [[sections]]
 id = "news"
+title = "Honors & Awards"
 type = "list"
 source = "news.toml"
