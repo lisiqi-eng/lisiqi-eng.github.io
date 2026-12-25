@@ -1,3 +1,3 @@
 I am an undergraduate student in Aerospace Engineering at Northwestern Polytechnical University.
 
-My research interests include 3D vision, 3D reconstruction and generation, and world models.
+My research focuses primarily on 3D reconstruction and generation.
