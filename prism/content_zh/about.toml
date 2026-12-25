@@ -1,7 +1,7 @@
 type = "about"
 
 [profile]
-research_interests = ["三维视觉", "三维重建&生成", "世界模型"]
+research_interests = ["三维视觉", "世界模型", "三维重建&生成"]
 
 [[sections]]
 id = "about"
