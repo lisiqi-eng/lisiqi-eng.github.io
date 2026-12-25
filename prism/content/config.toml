@@ -16,7 +16,7 @@ email = "lisiqi_@mail.nwpu.edu.cn"
 github = "https://github.com/lisiqi-eng"
 
 [features]
-enable_likes = false
+enable_likes = true
 enable_one_page_mode = false
 
 [i18n]

@@ -1,1 +1,7 @@
-news = []
+[[news]]
+date = "2026"
+content = "I received Northwestern Polytechnical University’s First-Class Scholarship for the second consecutive year."
+
+[[news]]
+date = "2025"
+content = "I received the National Scholarship and Northwestern Polytechnical University’s First-Class Scholarship."

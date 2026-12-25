@@ -55,7 +55,7 @@ export default function SelectedPublications({ publications, title, enableOnePag
                             ))}
                         </p>
                         <p className="text-sm text-neutral-600 mb-2">
-                            {pub.venue || pub.journal || pub.conference} {pub.year}
+                            {pub.venue}
                         </p>
                         <div className="flex flex-wrap gap-2">
                             <PublicationLinks pub={pub} />

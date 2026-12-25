@@ -1,7 +1,7 @@
 type = "about"
 
 [profile]
-research_interests = []
+research_interests = ["3D Vision", "3D Reconstruction & Generation", "World Models"]
 
 [[sections]]
 id = "about"

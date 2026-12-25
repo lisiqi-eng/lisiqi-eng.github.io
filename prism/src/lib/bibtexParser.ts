@@ -86,7 +86,8 @@ export function parseBibTeX(bibtexContent: string, locale?: string): Publication
       pages: tags.pages,
       doi: tags.doi,
       url: tags.url,
-      venue: cleanBibTeXString(tags.shortvenue),
+      venue: cleanBibTeXString(tags.shortvenue) ||
+        [cleanBibTeXString(tags.journal || tags.booktitle), year].filter(Boolean).join(' '),
       code: tags.code,
       abstract: cleanBibTeXString(tags.abstract),
       description: cleanBibTeXString(tags.description || tags.note),
