@@ -5,6 +5,7 @@ research_interests = ["3D Vision", "World Models", "3D Reconstruction & Generati
 
 [[sections]]
 id = "about"
+title = "About Me"
 type = "markdown"
 source = "bio.md"
 
